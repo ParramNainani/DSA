@@ -6,7 +6,6 @@ class Solution:
                 a.append(s[i])
             elif not a:
                 return False
-
             elif s[i] == "}" and a[-1] == "{":
                 a.pop()
             elif s[i] == ")" and a[-1] == "(":
